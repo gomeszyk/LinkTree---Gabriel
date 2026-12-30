@@ -1,172 +1,173 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
 :root {
-  color-scheme: light;
-  --page-bg: #e9eeeb;
-  --text: #111;
-  --button-bg: #5aea91;
-  --button-hover: #2d7047;
-  --button-text: #000;
-  --border: #000;
-  --shadow: #000;
+    color-scheme: light;
+    --page-bg: #7db3d9;
+    --text: #111;
+    --button-b: rgb(29, 133, 237);
+    --button-hover: rgb(20, 123, 137);
+    --button-text: #000;
+    --border: #000;
+    --shadow: #000;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+    :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --page-bg: #121a22;
+        --text: #edf5f7;
+        --button-bg: #174b59;
+        --button-hover: #216779;
+        --button-text: #f4fbff;
+        --border: #8edbe8;
+        --shadow: #071016;
+    }
+}
+
+:root[data-theme="dark"] {
     color-scheme: dark;
     --page-bg: #121a22;
     --text: #edf5f7;
     --button-bg: #174b59;
-    --button-hover: #216779;
+    --button-hover: #2872eb;
     --button-text: #f4fbff;
     --border: #8edbe8;
     --shadow: #071016;
-  }
-}
-
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --page-bg: #121a22;
-  --text: #edf5f7;
-  --button-bg: #174b59;
-  --button-hover: #216779;
-  --button-text: #f4fbff;
-  --border: #8edbe8;
-  --shadow: #071016;
 }
 
 :root[data-theme="light"] {
-  color-scheme: light;
-  --page-bg: #e9eeeb;
-  --text: #111;
-  --button-bg: #5aea91;
-  --button-hover: #2d7047;
-  --button-text: #000;
-  --border: #000;
-  --shadow: #000;
+    color-scheme: light;
+    --page-bg: #7db3d9;
+    --text: #111;
+    --button-bg: #5aea91;
+    --button-hover: rgb(1, 149, 255);
+    --button-text: #000;
+    --border: #000;
+    --shadow: #000;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  text-decoration: none;
-  color: var(--text);
-  font-family: "Poppins", sans-serif;
-  transition:
-    color 300ms ease,
-    background-color 300ms ease,
-    border-color 300ms ease,
-    box-shadow 300ms ease;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: var(--text);
+    font-family: "Poppins", sans-serif;
+    transition:
+        color 300ms ease,
+        background-color 300ms ease,
+        border-color 300ms ease,
+        box-shadow 300ms ease;
 }
 
 body {
-  width: 100%;
-  min-height: 100vh;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 15px;
-  background-color: var(--page-bg);
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    background-color: var(--page-bg);
 }
 
 .theme-toggle {
-  position: absolute;
-  top: 22px;
-  right: 22px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 16px;
-  border: 2px solid var(--border);
-  border-radius: 100px;
-  background: var(--button-bg);
-  color: var(--button-text);
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 2px solid var(--border);
+    border-radius: 100px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
 }
 
 .theme-toggle:hover {
-  background: var(--button-hover);
+    background: var(--button-hover);
 }
 
 .theme-toggle__icon {
-  color: var(--button-text);
-  font-size: 18px;
-  line-height: 1;
+    color: var(--button-text);
+    font-size: 18px;
+    line-height: 1;
 }
 
 img {
-  width: 200px;
-  height: 200px;
-  object-fit: cover;
-  border: 3px solid var(--border);
-  border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid var(--border);
+    border-radius: 50%;
 }
 
 h3 {
-  font-size: 22px;
+    font-size: 22px;
 }
 
 h2 {
-  font-weight: 500;
-  margin-bottom: 30px;
+    font-weight: 500;
+    margin-bottom: 30px;
 }
 
 .nav-links {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
-
-  & a {
     display: flex;
-    padding: 20px 90px;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    gap: 10px;
-    align-self: stretch;
-    border-radius: 100px;
-    border: 3px solid var(--border);
-    background: var(--button-bg);
-    box-shadow: 7px 7px 0 0 var(--shadow);
-    color: var(--button-text);
-    font-size: 22px;
-    font-weight: 400;
-    transition:
-      transform 0.2s ease-in,
-      background 0.2s ease-in;
-  }
+    gap: 20px;
 
-  & a:hover {
-    background-color: var(--button-hover);
-    transform: translateY(-3px);
-  }
+    & a {
+        display: flex;
+        padding: 20px 90px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        align-self: stretch;
+        border-radius: 100px;
+        border: 3px solid var(--border);
+        background: var(--button-b);
+        box-shadow: 7px 7px 0 0 var(--shadow);
+        color: var(--button-text);
+        font-size: 22px;
+        font-weight: 400;
+        transition:
+            transform 0.2s ease-in,
+            background 0.2s ease-in;
+    }
+
+    & a:hover {
+        background-color: var(--button-hover);
+        transform: translateY(-3px);
+    }
 }
 
 @media (max-width: 520px) {
-  .theme-toggle {
-    top: 14px;
-    right: 14px;
-  }
+    .theme-toggle {
+        top: 14px;
+        right: 14px;
+    }
 
-  .nav-links a {
-    padding: 16px 64px;
-  }
+    .nav-links a {
+        padding: 16px 64px;
+    }
 
-  h2 {
-    font-size: 18px;
-    text-align: center;
-  }
+    h2 {
+        font-size: 18px;
+        text-align: center;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-  }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
 }
