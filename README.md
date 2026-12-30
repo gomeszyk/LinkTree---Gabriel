@@ -2,7 +2,7 @@
 
 Página pessoal desenvolvida para reunir meus principais links em um só lugar.
 
-🔗 **Acesse:** [gomeszyk.github.io/LinkTree---Gabriel](https://gomeszyk.github.io/LinkTree---Gabriel/)
+🔗 **Repositório:** [github.com/gomeszyk/LinkTree---Gabriel](https://github.com/gomeszyk/LinkTree---Gabriel)
 
 ## ✨ Funcionalidades
 
