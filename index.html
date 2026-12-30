@@ -3,19 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (() => {
+        try {
+          const theme = localStorage.getItem("theme");
+          if (theme === "dark" || theme === "light") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch (_) {}
+      })();
+    </script>
     <link rel="stylesheet" href="styles.css" />
     <title>LinkTree</title>
   </head>
   <body>
+    <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false">
+      <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+      <span class="theme-toggle__label">Modo escuro</span>
+    </button>
+
     <img src="img/gabriel_img.jpeg" alt="Foto de Gabriel" />
 
     <h3>@gomeszyk</h3>
     <h2>Aspirante Desenvolvedor Full-Stack</h2>
 
     <div class="nav-links">
-      <a href="https://www.instagram.com/gomeszyk/" target="_blank">Instagram</a>
-      <a href="https://github.com/gomeszyk" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/gabriel-prado-gomess/" target="_blank">Linkedin</a>
+      <a href="https://www.instagram.com/gomeszyk/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://github.com/gomeszyk" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/gabriel-prado-gomess/" target="_blank" rel="noopener noreferrer">Linkedin</a>
     </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
