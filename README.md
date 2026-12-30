@@ -2,66 +2,54 @@
 
 Página pessoal desenvolvida para reunir meus principais links em um só lugar.
 
-🔗 **Repositório:** [github.com/gomeszyk/LinkTree---Gabriel](https://github.com/gomeszyk/LinkTree---Gabriel)
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
+
+</div>
 
 ## ✨ Funcionalidades
 
-- Links para Instagram, GitHub e LinkedIn.
-- Tema claro e escuro.
-- Detecção automática da preferência de tema do dispositivo.
-- Alternância manual entre os temas.
-- Preferência escolhida salva no navegador com `localStorage`.
-- Layout responsivo para dispositivos móveis.
-- Transições suaves entre as cores.
+- Reúne links para meus canais e contatos.
+- Tema claro e escuro com alternância manual.
+- Detecta a preferência de aparência do dispositivo com `prefers-color-scheme`.
+- Salva a escolha manual no `localStorage`.
+- Layout adaptável a diferentes tamanhos de tela.
+- Aplica a preferência de tema antes da renderização para evitar o flash de tema incorreto (FOUC).
+
+## 🚀 Acessar
+
+[Ver o repositório](https://github.com/gomeszyk/LinkTree---Gabriel)
 
 ## 🧰 Tecnologias
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+- JavaScript puro (Vanilla JS)
 
-## 📁 Estrutura do projeto
+## ▶️ Executar localmente
 
-```text
-LinkTree---Gabriel/
-├── img/
-│   └── gabriel_img.jpeg
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
+```bash
+git clone https://github.com/gomeszyk/LinkTree---Gabriel.git
+cd LinkTree---Gabriel
 ```
 
-## ▶️ Como executar localmente
+Abra o arquivo `index.html` no navegador ou utilize a extensão Live Server no Visual Studio Code.
 
-1. Clone este repositório:
+## 🎨 Tema
 
-   ```bash
-   git clone https://github.com/gomeszyk/LinkTree---Gabriel.git
-   ```
-
-2. Entre na pasta:
-
-   ```bash
-   cd LinkTree---Gabriel
-   ```
-
-3. Abra o arquivo `index.html` no navegador. Se preferir, utilize a extensão **Live Server** no Visual Studio Code.
-
-## 🎨 Como funciona o tema
-
-Ao abrir a página, o projeto verifica primeiro se existe uma preferência salva no navegador. Se não houver, utiliza a configuração de aparência do próprio dispositivo por meio de `prefers-color-scheme`.
-
-Ao clicar no botão de tema, a escolha é aplicada ao elemento `html` pelo atributo `data-theme` e armazenada no `localStorage` para as próximas visitas.
+Na inicialização, o projeto verifica se há uma preferência salva no navegador. Quando não existe, utiliza a configuração do sistema operacional. A escolha manual é aplicada ao elemento `html` pelo atributo `data-theme` e armazenada localmente.
 
 ## 👤 Autor
 
 **Gabriel Prado Gomes**
 
-- GitHub: [@gomeszyk](https://github.com/gomeszyk)
-- LinkedIn: [Gabriel Prado Gomes](https://www.linkedin.com/in/gabriel-prado-gomess/)
-- Instagram: [@gomeszyk](https://www.instagram.com/gomeszyk/)
+- [GitHub](https://github.com/gomeszyk)
+- [LinkedIn](https://www.linkedin.com/in/gabriel-prado-gomess/)
+- [Instagram](https://www.instagram.com/gomeszyk/)
 
 ---
 
-Feito por Gabriel como projeto de prática em desenvolvimento web.
+Projeto de prática e aprendizado em desenvolvimento web.
